@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="A red car cruising through a neon city at night"/>
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Seann. A red sports car racing through a neon city at night"/>
 </p>
 
 <p align="center">
@@ -28,14 +28,21 @@ currently:   building Laurel — a tournament maker website
 
 ### 🔧 The garage
 
+**On the road**
+
 | Vehicle | What it does | Engine |
 |---|---|---|
 | 🗄️ [**OffArchive**](https://github.com/sean259/OffArchive) | Curated pre-loved marketplace for clothes, footwear and essentials in Cebu, with admin-reviewed listings and no fees | Astro · Supabase · Cloudflare Workers |
 | 🚌 [**my-journey**](https://github.com/sean259/my-journey) | My portfolio as a scroll-driven 3D story: a CRT boots up and you ride a jeepney to CIT-U | Three.js · GSAP · Vite |
 | 🚀 [**UConvert-IT**](https://u-convertit-frontend.vercel.app) | All-in-one writing toolkit: paraphrase, humanize, OCR, AI detection, grammar check, quiz maker | Web |
-| 🏆 [**Laurel**](https://github.com/sean259/Laurel) *(in the shop)* | A tournament maker website | TypeScript |
-| 🛵 **QuestGo** *(in the shop)* | Campus errand & task sharing with ratings and live runner GPS | Next.js · Firebase |
 | 👤 [**Personal-Profile**](https://github.com/sean259/Personal-Profile) | My personal profile page | HTML · CSS · JS |
+
+**In the shop**
+
+| Vehicle | What it does | Engine |
+|---|---|---|
+| 🏆 [**Laurel**](https://github.com/sean259/Laurel) | A tournament maker website | TypeScript |
+| 🛵 **QuestGo** | Campus errand & task sharing with ratings and live runner GPS | Next.js · Firebase |
 
 ### 🧰 Toolbox
 
@@ -43,20 +50,16 @@ currently:   building Laurel — a tournament maker website
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,cs,astro,nextjs,threejs,vite,supabase,firebase,cloudflare,git,github,vscode&perline=8" alt="Tech stack"/>
 </p>
 
-### 📊 Dashboard
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sean259&show_icons=true&hide_border=true&bg_color=0f0d1a&title_color=ffd36b&icon_color=ff5e7e&text_color=c9b8ff&custom_title=Engine+Stats" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sean259&layout=compact&hide_border=true&bg_color=0f0d1a&title_color=ffd36b&text_color=c9b8ff&custom_title=Fuel+Mix" alt="Top languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sean259&hide_border=true&background=0f0d1a&ring=ff5e7e&fire=ffd36b&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffd36b&sideLabels=c9b8ff&dates=6f6597" alt="Streak"/>
-</p>
-
 ### 🏁 Contribution Grand Prix
 
 <p align="center">
-  <img src="dist/race-track.svg" width="100%" alt="A race car driving a lap through my contribution graph, collecting each day's commits as fuel"/>
+  <img src="dist/race-track.svg" width="100%" alt="A red sports car driving under my contribution graph, collecting each week's contributions as fuel"/>
 </p>
 
-<p align="center"><sub>Redrawn every night by a GitHub Action from my real contribution graph.</sub></p>
+### 📊 Dashboard
+
+<p align="center">
+  <img src="dist/dashboard.svg" width="100%" alt="My contributions in the last year, active days, streaks and most used languages"/>
+</p>
+
+<p align="center"><sub>Both are redrawn every night by a <a href="https://github.com/sean259/sean259/actions/workflows/race-track.yml">GitHub Action</a> from my real GitHub data.</sub></p>

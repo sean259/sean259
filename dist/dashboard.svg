@@ -2,10 +2,10 @@
 <style>text{font-family:'Segoe UI',Verdana,sans-serif}</style>
 <rect width="851" height="196" rx="14" fill="#0f0d1a"/>
 <defs><clipPath id="bar"><rect x="30" y="116" width="791" height="14" rx="7"/></clipPath></defs>
-<text x="30" y="56" font-size="30" font-weight="800" fill="#ffd36b">135<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="30" y="78" font-size="12" fill="#c9b8ff">Contributions, last year</text>
-<text x="228" y="56" font-size="30" font-weight="800" fill="#ffd36b">23<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="228" y="78" font-size="12" fill="#c9b8ff">Active days</text>
-<text x="426" y="56" font-size="30" font-weight="800" fill="#ffd36b">1<tspan font-size="14" font-weight="400" fill="#c9b8ff"> day</tspan></text><text x="426" y="78" font-size="12" fill="#c9b8ff">Current streak</text>
-<text x="623" y="56" font-size="30" font-weight="800" fill="#ffd36b">5<tspan font-size="14" font-weight="400" fill="#c9b8ff"> days</tspan></text><text x="623" y="78" font-size="12" fill="#c9b8ff">Longest streak</text>
+<text x="30" y="56" font-size="30" font-weight="800" fill="#ffd36b">279<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="30" y="78" font-size="12" fill="#c9b8ff">Contributions, last year</text>
+<text x="228" y="56" font-size="30" font-weight="800" fill="#ffd36b">36<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="228" y="78" font-size="12" fill="#c9b8ff">Active days</text>
+<text x="426" y="56" font-size="30" font-weight="800" fill="#ffd36b">12<tspan font-size="14" font-weight="400" fill="#c9b8ff"> days</tspan></text><text x="426" y="78" font-size="12" fill="#c9b8ff">Current streak</text>
+<text x="623" y="56" font-size="30" font-weight="800" fill="#ffd36b">12<tspan font-size="14" font-weight="400" fill="#c9b8ff"> days</tspan></text><text x="623" y="78" font-size="12" fill="#c9b8ff">Longest streak</text>
 <rect x="30" y="116" width="791" height="14" rx="7" fill="#1e1b2e"/>
 <rect x="30.0" y="116" width="284.8" height="14" fill="#3178c6" clip-path="url(#bar)"/>
 <circle cx="35" cy="158" r="5" fill="#3178c6"/><text x="46" y="162" font-size="12" fill="#fff">TypeScript <tspan fill="#a99bd6">36%</tspan></text>

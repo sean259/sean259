@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 851 196" width="851" height="196">
+<style>text{font-family:'Segoe UI',Verdana,sans-serif}</style>
+<rect width="851" height="196" rx="14" fill="#0f0d1a"/>
+<defs><clipPath id="bar"><rect x="30" y="116" width="791" height="14" rx="7"/></clipPath></defs>
+<text x="30" y="56" font-size="30" font-weight="800" fill="#ffd36b">–<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="30" y="78" font-size="12" fill="#c9b8ff">Contributions, last year</text>
+<text x="228" y="56" font-size="30" font-weight="800" fill="#ffd36b">–<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="228" y="78" font-size="12" fill="#c9b8ff">Active days</text>
+<text x="426" y="56" font-size="30" font-weight="800" fill="#ffd36b">–<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="426" y="78" font-size="12" fill="#c9b8ff">Current streak</text>
+<text x="623" y="56" font-size="30" font-weight="800" fill="#ffd36b">–<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="623" y="78" font-size="12" fill="#c9b8ff">Longest streak</text>
+<rect x="30" y="116" width="791" height="14" rx="7" fill="#1e1b2e"/>
+<text x="30" y="162" font-size="12" fill="#a99bd6">Waiting for the first GitHub Action run</text>
+</svg>

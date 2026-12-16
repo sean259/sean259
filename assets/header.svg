@@ -1,153 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260">
-  <defs>
-    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b0f1f"/>
-      <stop offset="0.65" stop-color="#2a1745"/>
-      <stop offset="1" stop-color="#5b1f4a"/>
-    </linearGradient>
-    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ff4d4d"/>
-      <stop offset="1" stop-color="#b3121b"/>
-    </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#fff6c2" stop-opacity="0.75"/>
-      <stop offset="1" stop-color="#fff6c2" stop-opacity="0"/>
-    </linearGradient>
-    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffcf5c"/>
-      <stop offset="1" stop-color="#ff5e7e"/>
-    </radialGradient>
-    <clipPath id="frame"><rect width="900" height="260" rx="16"/></clipPath>
-    <g id="skyline">
-      <rect x="0" y="120" width="40" height="70" fill="#1a1530"/>
-      <rect x="45" y="95" width="30" height="95" fill="#211a3d"/>
-      <rect x="80" y="130" width="55" height="60" fill="#1a1530"/>
-      <rect x="140" y="80" width="28" height="110" fill="#241c44"/>
-      <rect x="172" y="110" width="45" height="80" fill="#1a1530"/>
-      <rect x="222" y="140" width="35" height="50" fill="#211a3d"/>
-      <rect x="262" y="100" width="40" height="90" fill="#1a1530"/>
-      <rect x="306" y="125" width="50" height="65" fill="#241c44"/>
-      <rect x="360" y="90" width="26" height="100" fill="#1a1530"/>
-      <rect x="390" y="135" width="60" height="55" fill="#211a3d"/>
-      <g fill="#ffd36b" opacity="0.7">
-        <rect x="52" y="105" width="4" height="4"/><rect x="62" y="120" width="4" height="4"/>
-        <rect x="148" y="95" width="4" height="4"/><rect x="156" y="125" width="4" height="4"/>
-        <rect x="270" y="112" width="4" height="4"/><rect x="285" y="140" width="4" height="4"/>
-        <rect x="366" y="104" width="4" height="4"/><rect x="372" y="150" width="4" height="4"/>
-        <rect x="185" y="125" width="4" height="4"/><rect x="320" y="140" width="4" height="4"/>
-      </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Hi, I'm Seann. A red sports car racing through a neon city at night.">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f1f"/><stop offset="0.6" stop-color="#2a1745"/><stop offset="1" stop-color="#7a2555"/></linearGradient>
+<linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#ff4f7b"/></linearGradient>
+<linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#231c38"/><stop offset="1" stop-color="#0f0d1a"/></linearGradient>
+<linearGradient id="beam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff6c2" stop-opacity="0.6"/><stop offset="1" stop-color="#fff6c2" stop-opacity="0"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff5e7e" stop-opacity="0.75"/><stop offset="1" stop-color="#ff5e7e" stop-opacity="0"/></radialGradient>
+<clipPath id="frame"><rect width="900" height="300" rx="16"/></clipPath>
+<mask id="slats"><rect width="900" height="300" fill="#fff"/><g fill="#000"><rect y="140" width="900" height="3"/><rect y="154" width="900" height="4"/><rect y="168" width="900" height="6"/><rect y="184" width="900" height="8"/></g></mask>
+<g id="far"><rect x="0" y="147" width="38" height="65" fill="#2d1c49"/><rect x="40" y="143" width="47" height="69" fill="#33204f"/><rect x="89" y="168" width="48" height="44" fill="#2d1c49"/><rect x="139" y="157" width="46" height="55" fill="#2d1c49"/><rect x="187" y="174" width="30" height="38" fill="#2d1c49"/><rect x="219" y="145" width="32" height="67" fill="#2d1c49"/><rect x="253" y="167" width="44" height="45" fill="#33204f"/><rect x="299" y="172" width="30" height="40" fill="#33204f"/><rect x="331" y="166" width="40" height="46" fill="#33204f"/><rect x="373" y="147" width="39" height="65" fill="#33204f"/><rect x="414" y="149" width="34" height="63" fill="#33204f"/><g fill="#ffd36b" opacity="0.55"><rect x="24" y="155" width="3" height="4"/><rect x="6" y="177" width="3" height="4"/><rect x="24" y="177" width="3" height="4"/><rect x="64" y="151" width="3" height="4"/><rect x="73" y="151" width="3" height="4"/><rect x="55" y="173" width="3" height="4"/><rect x="46" y="184" width="3" height="4"/><rect x="55" y="184" width="3" height="4"/><rect x="64" y="195" width="3" height="4"/><rect x="95" y="176" width="3" height="4"/><rect x="113" y="176" width="3" height="4"/><rect x="122" y="176" width="3" height="4"/><rect x="104" y="187" width="3" height="4"/><rect x="113" y="187" width="3" height="4"/><rect x="95" y="198" width="3" height="4"/><rect x="113" y="198" width="3" height="4"/><rect x="145" y="165" width="3" height="4"/><rect x="145" y="176" width="3" height="4"/><rect x="145" y="187" width="3" height="4"/><rect x="163" y="187" width="3" height="4"/><rect x="172" y="187" width="3" height="4"/><rect x="154" y="198" width="3" height="4"/><rect x="202" y="182" width="3" height="4"/><rect x="202" y="193" width="3" height="4"/><rect x="234" y="153" width="3" height="4"/><rect x="243" y="153" width="3" height="4"/><rect x="225" y="175" width="3" height="4"/><rect x="234" y="175" width="3" height="4"/><rect x="225" y="186" width="3" height="4"/><rect x="234" y="197" width="3" height="4"/><rect x="243" y="197" width="3" height="4"/><rect x="286" y="186" width="3" height="4"/><rect x="259" y="197" width="3" height="4"/><rect x="314" y="191" width="3" height="4"/><rect x="305" y="202" width="3" height="4"/><rect x="314" y="202" width="3" height="4"/><rect x="355" y="196" width="3" height="4"/><rect x="397" y="155" width="3" height="4"/><rect x="379" y="166" width="3" height="4"/><rect x="379" y="177" width="3" height="4"/><rect x="388" y="177" width="3" height="4"/><rect x="388" y="188" width="3" height="4"/><rect x="438" y="168" width="3" height="4"/><rect x="429" y="179" width="3" height="4"/><rect x="438" y="179" width="3" height="4"/><rect x="429" y="190" width="3" height="4"/><rect x="438" y="190" width="3" height="4"/><rect x="438" y="201" width="3" height="4"/></g></g>
+<g id="near"><rect x="0" y="182" width="43" height="30" fill="#1c1634"/><rect x="45" y="191" width="29" height="21" fill="#1c1634"/><rect x="76" y="192" width="41" height="20" fill="#17122b"/><rect x="119" y="174" width="48" height="38" fill="#17122b"/><rect x="169" y="188" width="29" height="24" fill="#1c1634"/><rect x="200" y="185" width="45" height="27" fill="#17122b"/><rect x="247" y="197" width="33" height="15" fill="#1c1634"/><rect x="282" y="188" width="37" height="24" fill="#17122b"/><rect x="321" y="198" width="42" height="14" fill="#1c1634"/><rect x="365" y="179" width="26" height="33" fill="#1c1634"/><rect x="393" y="187" width="55" height="25" fill="#17122b"/><g fill="#ffd36b" opacity="0.55"><rect x="6" y="201" width="3" height="4"/><rect x="82" y="200" width="3" height="4"/><rect x="91" y="200" width="3" height="4"/><rect x="134" y="182" width="3" height="4"/><rect x="125" y="193" width="3" height="4"/><rect x="143" y="193" width="3" height="4"/><rect x="184" y="196" width="3" height="4"/></g></g>
+<g id="lamp"><path d="M0,216 V130 Q0,124 6,124 H24" fill="none" stroke="#4a4170" stroke-width="3"/><rect x="18" y="123" width="14" height="4" rx="2" fill="#ffe9ad"/><path d="M18,128 H32 L52,216 H-2Z" fill="#ffe9ad" opacity="0.07"/></g>
+
+<linearGradient id="paint" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#ff6a5e"/><stop offset="0.38" stop-color="#f0222f"/><stop offset="1" stop-color="#8d0b1c"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#4b6a94"/><stop offset="0.45" stop-color="#18203a"/><stop offset="1" stop-color="#0b0e1b"/>
+</linearGradient>
+<g id="wheel">
+  <circle r="19.5" fill="#0b0b11"/><circle r="14.6" fill="#23242f"/>
+  <path d="M-11,-7 A13,13 0 0 1 -3,-12.6 L-2,-8 A8,8 0 0 0 -7,-4.5Z" fill="#ffd36b"/>
+  <g>
+    <g stroke="#d9dcea" stroke-width="2.3" stroke-linecap="round">
+      <path d="M0,0 L-2.6,-13 M0,0 L2.6,-13"/>
+      <path d="M0,0 L-2.6,-13 M0,0 L2.6,-13" transform="rotate(72)"/>
+      <path d="M0,0 L-2.6,-13 M0,0 L2.6,-13" transform="rotate(144)"/>
+      <path d="M0,0 L-2.6,-13 M0,0 L2.6,-13" transform="rotate(216)"/>
+      <path d="M0,0 L-2.6,-13 M0,0 L2.6,-13" transform="rotate(288)"/>
     </g>
-    <g id="lamp">
-      <rect x="0" y="150" width="3" height="45" fill="#3a3358"/>
-      <rect x="0" y="150" width="14" height="3" fill="#3a3358"/>
-      <circle cx="14" cy="155" r="4" fill="#ffe08a"/>
-      <circle cx="14" cy="155" r="12" fill="#ffe08a" opacity="0.15"/>
-    </g>
-  </defs>
-
-  <g clip-path="url(#frame)">
-    <rect width="900" height="260" fill="url(#sky)"/>
-
-    <!-- stars twinkle -->
-    <g fill="#fff">
-      <circle cx="80" cy="30" r="1.2"><animate attributeName="opacity" values="1;0.2;1" dur="3s" repeatCount="indefinite"/></circle>
-      <circle cx="230" cy="55" r="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="2.4s" repeatCount="indefinite"/></circle>
-      <circle cx="410" cy="22" r="1.4"><animate attributeName="opacity" values="1;0.3;1" dur="4s" repeatCount="indefinite"/></circle>
-      <circle cx="560" cy="45" r="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="3.3s" repeatCount="indefinite"/></circle>
-      <circle cx="720" cy="28" r="1.2"><animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite"/></circle>
-      <circle cx="850" cy="60" r="1"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
-    </g>
-
-    <!-- retro sun -->
-    <circle cx="780" cy="118" r="52" fill="url(#sun)" opacity="0.95"/>
-    <g fill="#2a1745">
-      <rect x="720" y="118" width="120" height="3"/>
-      <rect x="720" y="130" width="120" height="5"/>
-      <rect x="720" y="144" width="120" height="7"/>
-    </g>
-
-    <!-- skyline parallax (slow) -->
-    <g>
-      <use href="#skyline" x="0"/><use href="#skyline" x="450"/><use href="#skyline" x="900"/>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-450 0" dur="12s" repeatCount="indefinite"/>
-    </g>
-
-    <!-- road -->
-    <rect x="0" y="190" width="900" height="70" fill="#14121f"/>
-    <rect x="0" y="190" width="900" height="3" fill="#ff5e7e" opacity="0.8"/>
-
-    <!-- street lamps (faster) -->
-    <g>
-      <use href="#lamp" x="40"/><use href="#lamp" x="340"/><use href="#lamp" x="640"/><use href="#lamp" x="940"/>
-      <animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="2.4s" repeatCount="indefinite"/>
-    </g>
-
-    <!-- lane dashes (fastest) -->
-    <line x1="0" y1="232" x2="960" y2="232" stroke="#ffd36b" stroke-width="4" stroke-dasharray="30 30">
-      <animate attributeName="stroke-dashoffset" from="0" to="60" dur="0.35s" repeatCount="indefinite"/>
-    </line>
-
-    <!-- speed lines -->
-    <g stroke="#ffffff" stroke-linecap="round" opacity="0.5">
-      <line x1="900" y1="205" x2="960" y2="205" stroke-width="2">
-        <animate attributeName="x1" values="900;-80" dur="0.9s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="960;-20" dur="0.9s" repeatCount="indefinite"/>
-      </line>
-      <line x1="900" y1="250" x2="980" y2="250" stroke-width="2">
-        <animate attributeName="x1" values="900;-100" dur="0.7s" begin="0.3s" repeatCount="indefinite"/>
-        <animate attributeName="x2" values="980;-20" dur="0.7s" begin="0.3s" repeatCount="indefinite"/>
-      </line>
-    </g>
-
-    <!-- the car: drifts forward/back a bit and bobs -->
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="150 0;210 0;150 0" dur="6s" repeatCount="indefinite"/>
-      <g>
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -1.5;0 0" dur="0.3s" repeatCount="indefinite"/>
-        <!-- headlight beam -->
-        <polygon points="190,198 330,180 330,232" fill="url(#beam)"/>
-        <!-- shadow -->
-        <ellipse cx="100" cy="238" rx="95" ry="6" fill="#000" opacity="0.45"/>
-        <!-- body -->
-        <path d="M10,215 Q12,198 35,195 L62,193 Q80,172 110,170 L140,170 Q160,172 175,192 L188,196 Q196,200 194,215 Q194,222 186,223 L18,223 Q9,222 10,215 Z" fill="url(#body)"/>
-        <!-- windows -->
-        <path d="M72,193 Q86,177 108,176 L120,176 L120,193 Z" fill="#8fd3ff" opacity="0.85"/>
-        <path d="M126,176 L140,176 Q154,178 165,193 L126,193 Z" fill="#8fd3ff" opacity="0.85"/>
-        <!-- racing stripe + details -->
-        <rect x="18" y="203" width="172" height="4" fill="#fff" opacity="0.9"/>
-        <rect x="183" y="198" width="10" height="6" rx="2" fill="#fff6c2"/>
-        <rect x="10" y="200" width="7" height="6" rx="2" fill="#ff2a2a"/>
-        <text x="96" y="219" font-family="Verdana, sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">CpE</text>
-        <!-- wheels -->
-        <g transform="translate(52 223)">
-          <circle r="15" fill="#111"/><circle r="8" fill="#9aa0b4"/>
-          <g stroke="#333" stroke-width="2">
-            <line x1="-8" y1="0" x2="8" y2="0"/><line x1="0" y1="-8" x2="0" y2="8"/>
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.4s" repeatCount="indefinite"/>
-          </g>
-        </g>
-        <g transform="translate(152 223)">
-          <circle r="15" fill="#111"/><circle r="8" fill="#9aa0b4"/>
-          <g stroke="#333" stroke-width="2">
-            <line x1="-8" y1="0" x2="8" y2="0"/><line x1="0" y1="-8" x2="0" y2="8"/>
-            <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.4s" repeatCount="indefinite"/>
-          </g>
-        </g>
-        <!-- exhaust puffs -->
-        <circle cx="4" cy="218" r="4" fill="#cfcfe0">
-          <animate attributeName="cx" values="4;-40" dur="0.8s" repeatCount="indefinite"/>
-          <animate attributeName="r" values="3;9" dur="0.8s" repeatCount="indefinite"/>
-          <animate attributeName="opacity" values="0.6;0" dur="0.8s" repeatCount="indefinite"/>
-        </circle>
-      </g>
-    </g>
-
-    <!-- title -->
-    <text x="450" y="62" font-family="'Segoe UI', Verdana, sans-serif" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle" letter-spacing="2">
-      HI, I'M <tspan fill="#ffd36b">SEANN</tspan>
-    </text>
-    <text x="450" y="92" font-family="'Segoe UI', Verdana, sans-serif" font-size="15" fill="#c9b8ff" text-anchor="middle" letter-spacing="4">
-      COMPUTER ENGINEER · BUILDER · GAMER
-    </text>
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.55s" repeatCount="indefinite"/>
   </g>
-</svg>
+  <circle r="14.2" fill="none" stroke="#d9dcea" stroke-width="1.5"/><circle r="3" fill="#f0222f"/>
+</g>
+<g id="car">
+  <!-- exhaust flame -->
+  <path d="M8,53 L-16,50.5 L-9,53.5 L-20,56 L8,57Z" fill="#ffb13b">
+    <animate attributeName="opacity" values="1;0.35;0.9;0.2;1" dur="0.35s" repeatCount="indefinite"/>
+  </path>
+  <!-- rear wing -->
+  <path d="M19,23 L15,9 L20,9 L27,22Z" fill="#12121c"/>
+  <path d="M-3,5 L33,8.5 Q35,11 32,11.5 L-3,9.5Z" fill="#1d1d2b"/><path d="M-5,2 L0,2 L1,13 L-4,13Z" fill="#f0222f"/>
+  <!-- dark underbody seen through the arches -->
+  <path d="M14,44 L250,46 L252,62 L14,62Z" fill="#0c0c14"/>
+  <!-- body -->
+  <path d="M12,59 C7,53 5,45 7,35 L4,24 C18,21.5 33,21 46,18.5 C66,8.5 88,3.5 112,3.5 C137,3.5 160,12 181,24.5 C207,27 235,33.5 250,43.5 C256,47.5 259,53 256,60 L225,60 A22.7,22.7 0 1 0 183,60 L72,60 A22.7,22.7 0 1 0 30,60Z" fill="url(#paint)"/>
+  <!-- side glass -->
+  <path d="M82,21.5 C95,11 108,7.8 120,7.8 C140,8.2 157,15 171,24.8 L148,26.2Z" fill="url(#glass)"/>
+  <path d="M117,7.6 L122,7.6 L127,24.8 L121,24.4Z" fill="#a50f20"/>
+  <path d="M133,10 L141,12 L153,25.4 L146,25.6Z" fill="#fff" opacity="0.16"/>
+  <!-- engine louvres on the rear deck -->
+  <path d="M50,19.5 L66,12.5 M56,20.5 L72,13 M62,21.2 L78,13.8" stroke="#3b0710" stroke-width="2"/>
+  <!-- highlights and shut lines -->
+  <path d="M8,27 C60,22 150,28 186,28.5 C212,30 234,36 249,44.5" fill="none" stroke="#ffb3a8" stroke-width="1.3" opacity="0.8"/>
+  <path d="M104,26 L99,52 L166,54 C170,44 168,34 162,27.5" fill="none" stroke="#6d0715" stroke-width="1"/>
+  <!-- side intake -->
+  <path d="M76,33 L103,30 L96,47 L84,45Z" fill="#0d0d16"/><path d="M80,36 L98,34" stroke="#3a3a4d" stroke-width="1.2"/>
+  <path d="M100,47 C130,42 158,44 178,50 L178,54 L98,54Z" fill="#6d0715" opacity="0.55"/>
+  <!-- skirt, splitter, diffuser -->
+  <path d="M73,57 L182,57 L185,63 L70,63Z" fill="#12121c"/>
+  <path d="M226,57 L257,57 L262,62 L227,62Z" fill="#12121c"/><path d="M234,50 L254,52 L255,56 L236,56Z" fill="#12121c"/>
+  <path d="M8,52 L29,55 L29,62 L14,62Z" fill="#12121c"/>
+  <!-- mirror, lights -->
+  <path d="M157,21 L166,19.5 L167,24 L159,25Z" fill="#c4182a"/>
+  <path d="M214,33.5 L243,40.5 L247,44 L224,39.5Z" fill="#12121c"/><path d="M217,34.8 L243,41.2 L245,43 L226,38Z" fill="#fff6c2"/>
+  <path d="M5,28 L22,27.5 L20,31 L6,32Z" fill="#ff3d5a"/><path d="M6,29 L16,28.7 L15,30 L6.4,30.5Z" fill="#ffd0d6"/>
+  <use href="#wheel" x="51" y="50.5"/><use href="#wheel" x="204" y="50.5"/>
+</g>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="900" height="300" fill="url(#sky)"/>
+<g fill="#fff"><circle cx="115" cy="100" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="2.9s" repeatCount="indefinite"/></circle><circle cx="168" cy="19" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="78" cy="10" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="306" cy="110" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/></circle><circle cx="793" cy="15" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="2.5s" repeatCount="indefinite"/></circle><circle cx="293" cy="107" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="186" cy="113" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="3.9s" repeatCount="indefinite"/></circle><circle cx="118" cy="41" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="229" cy="11" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="858" cy="90" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="4.0s" repeatCount="indefinite"/></circle><circle cx="836" cy="41" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="4.2s" repeatCount="indefinite"/></circle><circle cx="829" cy="42" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="3.8s" repeatCount="indefinite"/></circle><circle cx="208" cy="29" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/></circle><circle cx="652" cy="119" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="4.3s" repeatCount="indefinite"/></circle><circle cx="759" cy="117" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="878" cy="120" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="391" cy="19" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="875" cy="85" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.2s" repeatCount="indefinite"/></circle><circle cx="296" cy="19" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="847" cy="118" r="1"><animate attributeName="opacity" values="1;0.25;1" dur="4.5s" repeatCount="indefinite"/></circle><circle cx="570" cy="115" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="317" cy="8" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.3s" repeatCount="indefinite"/></circle><circle cx="731" cy="120" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="329" cy="116" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="2.5s" repeatCount="indefinite"/></circle><circle cx="793" cy="73" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="209" cy="60" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.7s" repeatCount="indefinite"/></circle><circle cx="275" cy="112" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="3.4s" repeatCount="indefinite"/></circle><circle cx="826" cy="13" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="3.1s" repeatCount="indefinite"/></circle><circle cx="93" cy="13" r="0.8"><animate attributeName="opacity" values="1;0.25;1" dur="2.7s" repeatCount="indefinite"/></circle><circle cx="492" cy="97" r="1.3"><animate attributeName="opacity" values="1;0.25;1" dur="3.0s" repeatCount="indefinite"/></circle></g>
+<circle cx="770" cy="146" r="66" fill="url(#sun)" mask="url(#slats)"/>
+<g><use href="#far" x="0"/><use href="#far" x="450"/><use href="#far" x="900"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-450 0" dur="30s" repeatCount="indefinite"/></g>
+<g><use href="#near" x="0"/><use href="#near" x="450"/><use href="#near" x="900"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-450 0" dur="14s" repeatCount="indefinite"/></g>
+<rect y="212" width="900" height="88" fill="url(#road)"/>
+<rect y="211" width="900" height="3" fill="#ff5e7e"/>
+<g><use href="#lamp" x="40"/><use href="#lamp" x="340"/><use href="#lamp" x="640"/><use href="#lamp" x="940"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-300 0" dur="1.8s" repeatCount="indefinite"/></g>
+<g fill="#ffd36b"><path d="M0,248 h44 l-5,5 h-44Z"/><path d="M90,248 h44 l-5,5 h-44Z"/><path d="M180,248 h44 l-5,5 h-44Z"/><path d="M270,248 h44 l-5,5 h-44Z"/><path d="M360,248 h44 l-5,5 h-44Z"/><path d="M450,248 h44 l-5,5 h-44Z"/><path d="M540,248 h44 l-5,5 h-44Z"/><path d="M630,248 h44 l-5,5 h-44Z"/><path d="M720,248 h44 l-5,5 h-44Z"/><path d="M810,248 h44 l-5,5 h-44Z"/><path d="M900,248 h44 l-5,5 h-44Z"/><path d="M990,248 h44 l-5,5 h-44Z"/><animateTransform attributeName="transform" type="translate" from="0 0" to="-90 0" dur="0.32s" repeatCount="indefinite"/></g>
+<g fill="#fff"><rect x="900" y="196" width="90" height="2" rx="1" opacity="0.35"><animate attributeName="x" values="940;-130" dur="0.9s" begin="-0.2s" repeatCount="indefinite"/></rect><rect x="900" y="228" width="130" height="2" rx="1" opacity="0.4"><animate attributeName="x" values="940;-170" dur="0.7s" begin="-0.5s" repeatCount="indefinite"/></rect><rect x="900" y="286" width="160" height="2" rx="1" opacity="0.45"><animate attributeName="x" values="940;-200" dur="0.6s" begin="-0.1s" repeatCount="indefinite"/></rect><rect x="900" y="176" width="60" height="2" rx="1" opacity="0.25"><animate attributeName="x" values="940;-100" dur="1.2s" begin="-0.8s" repeatCount="indefinite"/></rect></g>
+<!-- sports car: side view, nose to the right, driving right -->
+<g transform="translate(210 184)">
+<ellipse cx="170" cy="92" rx="205" ry="17" fill="url(#glow)"/>
+<g transform="scale(1.3)"><ellipse cx="130" cy="70" rx="126" ry="3.5" fill="#08070f" opacity="0.85"/>
+<path d="M244,42 L420,34 L420,74 L246,45Z" fill="url(#beam)"/>
+<g><use href="#car"/><animateTransform attributeName="transform" type="translate" values="0 0;0 -0.7;0 0.3;0 0" dur="0.5s" repeatCount="indefinite"/></g></g>
+</g>
+<text x="450" y="58" font-family="'Segoe UI',Verdana,sans-serif" font-size="36" font-weight="800" fill="#fff" text-anchor="middle" letter-spacing="2">HI, I'M <tspan fill="#ffd36b">SEANN</tspan></text>
+<text x="450" y="86" font-family="'Segoe UI',Verdana,sans-serif" font-size="14" fill="#d6c9ff" text-anchor="middle" letter-spacing="4">COMPUTER ENGINEER · BUILDER · GAMER</text>
+</g></svg>

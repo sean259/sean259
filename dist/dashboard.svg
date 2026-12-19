@@ -2,21 +2,21 @@
 <style>text{font-family:'Segoe UI',Verdana,sans-serif}</style>
 <rect width="851" height="196" rx="14" fill="#0f0d1a"/>
 <defs><clipPath id="bar"><rect x="30" y="116" width="791" height="14" rx="7"/></clipPath></defs>
-<text x="30" y="56" font-size="30" font-weight="800" fill="#ffd36b">283<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="30" y="78" font-size="12" fill="#c9b8ff">Contributions, last year</text>
-<text x="228" y="56" font-size="30" font-weight="800" fill="#ffd36b">37<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="228" y="78" font-size="12" fill="#c9b8ff">Active days</text>
-<text x="426" y="56" font-size="30" font-weight="800" fill="#ffd36b">1<tspan font-size="14" font-weight="400" fill="#c9b8ff"> day</tspan></text><text x="426" y="78" font-size="12" fill="#c9b8ff">Current streak</text>
+<text x="30" y="56" font-size="30" font-weight="800" fill="#ffd36b">288<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="30" y="78" font-size="12" fill="#c9b8ff">Contributions, last year</text>
+<text x="228" y="56" font-size="30" font-weight="800" fill="#ffd36b">38<tspan font-size="14" font-weight="400" fill="#c9b8ff"></tspan></text><text x="228" y="78" font-size="12" fill="#c9b8ff">Active days</text>
+<text x="426" y="56" font-size="30" font-weight="800" fill="#ffd36b">2<tspan font-size="14" font-weight="400" fill="#c9b8ff"> days</tspan></text><text x="426" y="78" font-size="12" fill="#c9b8ff">Current streak</text>
 <text x="623" y="56" font-size="30" font-weight="800" fill="#ffd36b">12<tspan font-size="14" font-weight="400" fill="#c9b8ff"> days</tspan></text><text x="623" y="78" font-size="12" fill="#c9b8ff">Longest streak</text>
 <rect x="30" y="116" width="791" height="14" rx="7" fill="#1e1b2e"/>
-<rect x="30.0" y="116" width="288.5" height="14" fill="#3178c6" clip-path="url(#bar)"/>
-<circle cx="35" cy="158" r="5" fill="#3178c6"/><text x="46" y="162" font-size="12" fill="#fff">TypeScript <tspan fill="#a99bd6">37%</tspan></text>
-<rect x="320.5" y="116" width="201.9" height="14" fill="#ff5a03" clip-path="url(#bar)"/>
-<circle cx="167" cy="158" r="5" fill="#ff5a03"/><text x="178" y="162" font-size="12" fill="#fff">Astro <tspan fill="#a99bd6">26%</tspan></text>
-<rect x="524.4" y="116" width="142.8" height="14" fill="#f1e05a" clip-path="url(#bar)"/>
+<rect x="30.0" y="116" width="298.3" height="14" fill="#3178c6" clip-path="url(#bar)"/>
+<circle cx="35" cy="158" r="5" fill="#3178c6"/><text x="46" y="162" font-size="12" fill="#fff">TypeScript <tspan fill="#a99bd6">38%</tspan></text>
+<rect x="330.3" y="116" width="197.9" height="14" fill="#ff5a03" clip-path="url(#bar)"/>
+<circle cx="167" cy="158" r="5" fill="#ff5a03"/><text x="178" y="162" font-size="12" fill="#fff">Astro <tspan fill="#a99bd6">25%</tspan></text>
+<rect x="530.2" y="116" width="140.0" height="14" fill="#f1e05a" clip-path="url(#bar)"/>
 <circle cx="299" cy="158" r="5" fill="#f1e05a"/><text x="310" y="162" font-size="12" fill="#fff">JavaScript <tspan fill="#a99bd6">18%</tspan></text>
-<rect x="669.3" y="116" width="90.0" height="14" fill="#663399" clip-path="url(#bar)"/>
-<circle cx="430" cy="158" r="5" fill="#663399"/><text x="442" y="162" font-size="12" fill="#fff">CSS <tspan fill="#a99bd6">12%</tspan></text>
-<rect x="761.3" y="116" width="31.3" height="14" fill="#e34c26" clip-path="url(#bar)"/>
+<rect x="672.2" y="116" width="88.2" height="14" fill="#663399" clip-path="url(#bar)"/>
+<circle cx="430" cy="158" r="5" fill="#663399"/><text x="442" y="162" font-size="12" fill="#fff">CSS <tspan fill="#a99bd6">11%</tspan></text>
+<rect x="762.4" y="116" width="30.6" height="14" fill="#e34c26" clip-path="url(#bar)"/>
 <circle cx="562" cy="158" r="5" fill="#e34c26"/><text x="573" y="162" font-size="12" fill="#fff">HTML <tspan fill="#a99bd6">4%</tspan></text>
-<rect x="794.6" y="116" width="24.4" height="14" fill="#6f6597" clip-path="url(#bar)"/>
+<rect x="795.1" y="116" width="23.9" height="14" fill="#6f6597" clip-path="url(#bar)"/>
 <circle cx="694" cy="158" r="5" fill="#6f6597"/><text x="705" y="162" font-size="12" fill="#fff">Other <tspan fill="#a99bd6">3%</tspan></text>
 </svg>

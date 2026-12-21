@@ -27,6 +27,7 @@ BAR = "url(#bar)"
 # The typeface travels inside each image, because GitHub blocks outside fonts.
 TYPE = ("text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}"
         ".wide{font-family:ArchivoWide,Archivo,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:600}"
+        ".tech{font-family:ArchivoTech,'Arial Narrow',Archivo,'Segoe UI',Arial,sans-serif;font-weight:500}"
         ".body{font-family:Archivo,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;font-weight:400}")
 FONT_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "fonts.css")
 

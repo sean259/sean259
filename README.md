@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Seann, Computer Engineering student and full-stack developer"/>
+  <img src="assets/header.svg" width="100%" alt="Seann, full-stack and UI/UX developer and Computer Engineering student"/>
 </p>
 
-I'm a Computer Engineering student who builds full-stack web apps, from a pre-loved marketplace in Cebu to a scroll-driven 3D portfolio. Right now I'm building [Laurel](https://github.com/sean259/Laurel), a tournament maker website.
+I'm a full-stack and UI/UX developer studying Computer Engineering. I design and build web apps end to end, from a pre-loved marketplace in Cebu to a scroll-driven 3D portfolio. Right now I'm building [Laurel](https://github.com/sean259/Laurel), a tournament maker website.
 
 ## Projects
 

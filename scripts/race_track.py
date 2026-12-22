@@ -20,8 +20,8 @@ INNER = WIDTH - 2 * PAD
 WEEKS_SHOWN = 26
 TIMEZONE = dt.timezone(dt.timedelta(hours=8))  # Philippines
 
-TEXT, MUTED, ACCENT = "#f0f3f7", "#8e97a3", "#5aa9f7"
-LINE, AXIS, TRACK = "#1e2836", "#37455a", "#222d3c"
+TEXT, MUTED, ACCENT = "#f4f1ff", "#9a93b8", "#ff2fd6"
+LINE, AXIS, TRACK = "#1c1830", "#3a3360", "#211c38"
 BAR = "url(#bar)"
 
 # The typeface travels inside each image, because GitHub blocks outside fonts.
@@ -43,9 +43,9 @@ def stylesheet():
 def panel(width, height):
     """Dark card with a soft top light."""
     return (
-        '<defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#131c29"/>'
-        '<stop offset="1" stop-color="#0b1018"/></linearGradient><linearGradient id="pe" x1="0" y1="0" x2="0" y2="1">'
-        '<stop offset="0" stop-color="#fff" stop-opacity="0.2"/><stop offset="1" stop-color="#fff" stop-opacity="0.06"/>'
+        '<defs><linearGradient id="pf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#120e24"/>'
+        '<stop offset="1" stop-color="#07060d"/></linearGradient><linearGradient id="pe" x1="0" y1="0" x2="1" y2="1">'
+        '<stop offset="0" stop-color="#2ff3ff" stop-opacity="0.6"/><stop offset="0.5" stop-color="#9b5cff" stop-opacity="0.25"/><stop offset="1" stop-color="#ff2fd6" stop-opacity="0.5"/>'
         "</linearGradient></defs>"
         f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="13.5" fill="url(#pf)" stroke="url(#pe)"/>'
     )
@@ -128,8 +128,8 @@ def summarize(weeks, total):
 
 
 LEVELS = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"]
-HEAT = ["#172131", "#123f6e", "#1d67b0", "#4a9cf0", "#b5dbff"]   # one hue, dark to bright
-BLUE, SOFT = "#5aa9f7", "#b8c3d1"
+HEAT = ["#17142a", "#0d3d58", "#0b7899", "#14c3e6", "#8af8ff"]   # one hue, dark to bright
+BLUE, SOFT = "#2ff3ff", "#c9c3e6"
 
 
 def axis_step(peak):
@@ -176,11 +176,11 @@ def build(weeks, totals, stats, langs, updated):
     out = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WIDTH} {height}" width="{WIDTH}" height="{height}">', stylesheet(),
         panel(WIDTH, height),
-        '<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0.38"/>'
-        '<stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></linearGradient>'
-        '<radialGradient id="halo"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0.55"/><stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></radialGradient>'
-        '<linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0"/><stop offset="0.5" stop-color="#5aa9f7" stop-opacity="0.9"/>'
-        '<stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></linearGradient></defs>',
+        '<defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2ff3ff" stop-opacity="0.3"/>'
+        '<stop offset="1" stop-color="#2ff3ff" stop-opacity="0"/></linearGradient>'
+        '<radialGradient id="halo"><stop offset="0" stop-color="#ff2fd6" stop-opacity="0.7"/><stop offset="1" stop-color="#ff2fd6" stop-opacity="0"/></radialGradient>'
+        '<filter id="glow" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="2.4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#2ff3ff" stop-opacity="0"/><stop offset="0.5" stop-color="#ff2fd6" stop-opacity="0.95"/>'
+        '<stop offset="1" stop-color="#2ff3ff" stop-opacity="0"/></linearGradient></defs>',
         f'<rect x="120" y="0.5" width="{WIDTH - 240}" height="1" fill="url(#top)"/>',
     ]
 
@@ -228,7 +228,7 @@ def build(weeks, totals, stats, langs, updated):
         offset = 7 - len(week) if c == 0 else 0
         for i, day in enumerate(week):
             level = LEVELS.index(day.get("contributionLevel", "NONE")) if day.get("contributionLevel") in LEVELS else 0
-            out.append(f'<rect x="{x}" y="{top + (i + offset) * step}" width="{cell}" height="{cell}" rx="2.5" fill="{HEAT[level]}"/>')
+            out.append(f'<rect x="{x}" y="{top + (i + offset) * step}" width="{cell}" height="{cell}" rx="2.5" fill="{HEAT[level]}"{' filter="url(#glow)"' if level == 4 else ''}/>')
     out.append(f'<path d="M1,325.5 H{WIDTH - 1}" stroke="{LINE}"/>')
 
     # ---- weekly trend
@@ -247,7 +247,7 @@ def build(weeks, totals, stats, langs, updated):
     line = smooth(pts)
     if line:
         out.append(f'<path d="{line} L{right},{base} L{left},{base}Z" fill="url(#area)"/>')
-        out.append(f'<path d="{line}" fill="none" stroke="{BLUE}" stroke-width="2" stroke-linejoin="round"/>')
+        out.append(f'<path d="{line}" fill="none" stroke="{BLUE}" stroke-width="2" stroke-linejoin="round" filter="url(#glow)"/>')
     last_month = None
     last_x = -99
     for k, (first, n) in enumerate(totals):
@@ -261,7 +261,7 @@ def build(weeks, totals, stats, langs, updated):
         k = next(i for i, w in enumerate(totals) if w[0] == best_first)
         bx, by = pts[k]
         out.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="14" fill="url(#halo)"/>'
-                   f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="4.5" fill="#0b1018" stroke="{TEXT}" stroke-width="2"/>')
+                   f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="4.5" fill="#07060d" stroke="{ACCENT}" stroke-width="2"/>')
         anchor = "end" if bx > right - 60 else "start"
         dx = -12 if anchor == "end" else 12
         out.append(text(bx + dx, by - 2, f"{best} contributions", 12, TEXT, f'text-anchor="{anchor}" font-weight="600"'))

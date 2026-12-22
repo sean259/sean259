@@ -8,14 +8,14 @@ text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,A
 <defs><linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0.38"/><stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></linearGradient><radialGradient id="halo"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0.55"/><stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></radialGradient><linearGradient id="top" x1="0" x2="1"><stop offset="0" stop-color="#5aa9f7" stop-opacity="0"/><stop offset="0.5" stop-color="#5aa9f7" stop-opacity="0.9"/><stop offset="1" stop-color="#5aa9f7" stop-opacity="0"/></linearGradient></defs>
 <rect x="120" y="0.5" width="660" height="1" fill="url(#top)"/>
 <text x="36.0" y="40.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >CONTRIBUTIONS</text>
-<text x="36.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">288</text>
+<text x="36.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">326</text>
 <text x="36.0" y="104.0" font-size="12.5" fill="#b8c3d1" >Last 12 months</text>
 <text x="253.0" y="40.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >ACTIVE DAYS</text>
-<text x="253.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">38</text>
-<text x="253.0" y="104.0" font-size="12.5" fill="#b8c3d1" >10% of days</text>
+<text x="253.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">39</text>
+<text x="253.0" y="104.0" font-size="12.5" fill="#b8c3d1" >11% of days</text>
 <path d="M225,26 V108" stroke="#1e2836"/>
 <text x="478.0" y="40.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >CURRENT STREAK</text>
-<text x="478.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">2 <tspan class="body" font-size="15" fill="#8e97a3">days</tspan></text>
+<text x="478.0" y="82.0" font-size="36" fill="#f0f3f7" class="wide">1 <tspan class="body" font-size="15" fill="#8e97a3">day</tspan></text>
 <text x="478.0" y="104.0" font-size="12.5" fill="#b8c3d1" >Longest 12 days</text>
 <path d="M450,26 V108" stroke="#1e2836"/>
 <text x="703.0" y="40.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >BEST WEEK</text>
@@ -370,47 +370,49 @@ text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,A
 <rect x="763" y="190" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="763" y="205" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="763" y="220" width="11" height="11" rx="2.5" fill="#172131"/>
-<rect x="763" y="235" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
-<rect x="763" y="250" width="11" height="11" rx="2.5" fill="#1d67b0"/>
-<rect x="763" y="265" width="11" height="11" rx="2.5" fill="#b5dbff"/>
-<rect x="763" y="280" width="11" height="11" rx="2.5" fill="#b5dbff"/>
-<rect x="778" y="190" width="11" height="11" rx="2.5" fill="#b5dbff"/>
-<rect x="778" y="205" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="763" y="235" width="11" height="11" rx="2.5" fill="#1d67b0"/>
+<rect x="763" y="250" width="11" height="11" rx="2.5" fill="#123f6e"/>
+<rect x="763" y="265" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="763" y="280" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="778" y="190" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="778" y="205" width="11" height="11" rx="2.5" fill="#1d67b0"/>
 <rect x="778" y="220" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="778" y="235" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="778" y="250" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="778" y="265" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="778" y="280" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="793" y="190" width="11" height="11" rx="2.5" fill="#172131"/>
-<rect x="793" y="205" width="11" height="11" rx="2.5" fill="#1d67b0"/>
-<rect x="793" y="220" width="11" height="11" rx="2.5" fill="#b5dbff"/>
-<rect x="793" y="235" width="11" height="11" rx="2.5" fill="#1d67b0"/>
-<rect x="793" y="250" width="11" height="11" rx="2.5" fill="#1d67b0"/>
+<rect x="793" y="205" width="11" height="11" rx="2.5" fill="#123f6e"/>
+<rect x="793" y="220" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="793" y="235" width="11" height="11" rx="2.5" fill="#123f6e"/>
+<rect x="793" y="250" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="793" y="265" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="793" y="280" width="11" height="11" rx="2.5" fill="#123f6e"/>
-<rect x="808" y="190" width="11" height="11" rx="2.5" fill="#1d67b0"/>
+<rect x="808" y="190" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="808" y="205" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="808" y="220" width="11" height="11" rx="2.5" fill="#172131"/>
-<rect x="808" y="235" width="11" height="11" rx="2.5" fill="#1d67b0"/>
+<rect x="808" y="235" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="808" y="250" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="808" y="265" width="11" height="11" rx="2.5" fill="#172131"/>
-<rect x="808" y="280" width="11" height="11" rx="2.5" fill="#b5dbff"/>
+<rect x="808" y="280" width="11" height="11" rx="2.5" fill="#1d67b0"/>
 <text x="823.0" y="181.0" font-size="10.5" fill="#8e97a3" >Dec</text>
-<rect x="823" y="190" width="11" height="11" rx="2.5" fill="#b5dbff"/>
+<rect x="823" y="190" width="11" height="11" rx="2.5" fill="#1d67b0"/>
 <rect x="823" y="205" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="823" y="220" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="823" y="235" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="823" y="250" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="823" y="265" width="11" height="11" rx="2.5" fill="#123f6e"/>
-<rect x="823" y="280" width="11" height="11" rx="2.5" fill="#1d67b0"/>
+<rect x="823" y="280" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="838" y="190" width="11" height="11" rx="2.5" fill="#123f6e"/>
-<rect x="838" y="205" width="11" height="11" rx="2.5" fill="#1d67b0"/>
-<rect x="838" y="220" width="11" height="11" rx="2.5" fill="#4a9cf0"/>
+<rect x="838" y="205" width="11" height="11" rx="2.5" fill="#123f6e"/>
+<rect x="838" y="220" width="11" height="11" rx="2.5" fill="#1d67b0"/>
 <rect x="838" y="235" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="838" y="250" width="11" height="11" rx="2.5" fill="#172131"/>
 <rect x="838" y="265" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="838" y="280" width="11" height="11" rx="2.5" fill="#123f6e"/>
 <rect x="853" y="190" width="11" height="11" rx="2.5" fill="#172131"/>
+<rect x="853" y="205" width="11" height="11" rx="2.5" fill="#172131"/>
+<rect x="853" y="220" width="11" height="11" rx="2.5" fill="#b5dbff"/>
 <path d="M1,325.5 H899" stroke="#1e2836"/>
 <text x="36.0" y="357.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >CONTRIBUTIONS PER WEEK</text>
 <text x="560.0" y="357.0" font-size="11" fill="#8e97a3" text-anchor="end">Last 26 full weeks</text>
@@ -439,28 +441,28 @@ text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,A
 <text x="616.0" y="357.0" font-size="10.5" fill="#8e97a3" letter-spacing="1.4" >LANGUAGES</text>
 <text x="864.0" y="357.0" font-size="11" fill="#8e97a3" text-anchor="end">Public repos</text>
 <text x="616.0" y="392.0" font-size="12.5" fill="#f0f3f7" >TypeScript</text>
-<text x="864.0" y="392.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">38%</text>
+<text x="864.0" y="392.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">52%</text>
 <rect x="616" y="399" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="399" width="95.2" height="3" rx="1.5" fill="#5aa9f7" opacity="1"/>
+<rect x="616" y="399" width="129.8" height="3" rx="1.5" fill="#5aa9f7" opacity="1"/>
 <text x="616.0" y="421.0" font-size="12.5" fill="#f0f3f7" >Astro</text>
-<text x="864.0" y="421.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">25%</text>
+<text x="864.0" y="421.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">18%</text>
 <rect x="616" y="428" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="428" width="62.6" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
+<rect x="616" y="428" width="44.9" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
 <text x="616.0" y="450.0" font-size="12.5" fill="#f0f3f7" >JavaScript</text>
-<text x="864.0" y="450.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">18%</text>
+<text x="864.0" y="450.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">15%</text>
 <rect x="616" y="457" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="457" width="45.1" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
+<rect x="616" y="457" width="38.1" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
 <text x="616.0" y="479.0" font-size="12.5" fill="#f0f3f7" >CSS</text>
-<text x="864.0" y="479.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">11%</text>
+<text x="864.0" y="479.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">9%</text>
 <rect x="616" y="486" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="486" width="27.6" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
+<rect x="616" y="486" width="21.8" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
 <text x="616.0" y="508.0" font-size="12.5" fill="#f0f3f7" >HTML</text>
-<text x="864.0" y="508.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">4%</text>
+<text x="864.0" y="508.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">3%</text>
 <rect x="616" y="515" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="515" width="10.0" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
+<rect x="616" y="515" width="7.9" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
 <text x="616.0" y="537.0" font-size="12.5" fill="#f0f3f7" >Other</text>
-<text x="864.0" y="537.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">3%</text>
+<text x="864.0" y="537.0" font-size="12.5" fill="#b8c3d1" text-anchor="end" font-variant-numeric="tabular-nums">2%</text>
 <rect x="616" y="544" width="248" height="3" rx="1.5" fill="#222d3c"/>
-<rect x="616" y="544" width="7.5" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
-<text x="36.0" y="578.0" font-size="11" fill="#8e97a3" >Updated Dec 21, 2026</text>
+<rect x="616" y="544" width="5.5" height="3" rx="1.5" fill="#b8c3d1" opacity="0.55"/>
+<text x="36.0" y="578.0" font-size="11" fill="#8e97a3" >Updated Dec 22, 2026</text>
 </svg>

@@ -414,6 +414,7 @@ text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,A
 <rect x="853" y="205" width="11" height="11" rx="2.5" fill="#17142a"/>
 <rect x="853" y="220" width="11" height="11" rx="2.5" fill="#8af8ff" filter="url(#glow)"/>
 <rect x="853" y="235" width="11" height="11" rx="2.5" fill="#0d3d58"/>
+<rect x="853" y="250" width="11" height="11" rx="2.5" fill="#17142a"/>
 <path d="M1,325.5 H899" stroke="#1c1830"/>
 <text x="36.0" y="357.0" font-size="10.5" fill="#9a93b8" letter-spacing="1.4" >CONTRIBUTIONS PER WEEK</text>
 <text x="560.0" y="357.0" font-size="11" fill="#9a93b8" text-anchor="end">Last 26 full weeks</text>
@@ -465,5 +466,5 @@ text{font-family:Archivo,-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,A
 <text x="864.0" y="537.0" font-size="12.5" fill="#c9c3e6" text-anchor="end" font-variant-numeric="tabular-nums">2%</text>
 <rect x="616" y="544" width="248" height="3" rx="1.5" fill="#211c38"/>
 <rect x="616" y="544" width="5.5" height="3" rx="1.5" fill="#c9c3e6" opacity="0.55"/>
-<text x="36.0" y="578.0" font-size="11" fill="#9a93b8" >Updated Dec 24, 2026</text>
+<text x="36.0" y="578.0" font-size="11" fill="#9a93b8" >Updated Dec 25, 2026</text>
 </svg>
